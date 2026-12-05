@@ -19,6 +19,7 @@ hugo: init
 			printf '%s\n' '+++'; \
 			printf '%s\n' '<div class="resume">'; \
 			pandoc --lua-filter=pdc-links-target-blank.lua \
+				--lua-filter=pdc-hugo.lua \
 				--from markdown --to html \
 				$$f && \
 			printf '%s\n' '</div>'; \
