@@ -3,7 +3,27 @@ IN_DIR=markdown
 STYLES_DIR=styles
 STYLE=chmduquesne
 
-all: html pdf docx rtf
+all: html pdf docx rtf hugo
+
+.PHONY: all html pdf docx rtf hugo init dir version clean
+
+hugo: init
+	for f in $(IN_DIR)/*.md; do \
+		FILE_NAME=`basename $$f .md`; \
+		echo $$FILE_NAME-hugo.html; \
+		( \
+			printf '%s\n' '+++'; \
+			printf '%s\n' 'title = "Tyler Duzan"'; \
+			printf '%s\n' 'type = "page"'; \
+			printf '%s\n' 'layout = "resume"'; \
+			printf '%s\n' '+++'; \
+			printf '%s\n' '<div class="resume">'; \
+			pandoc --lua-filter=pdc-links-target-blank.lua \
+				--from markdown --to html \
+				$$f && \
+			printf '%s\n' '</div>'; \
+		) > $(OUT_DIR)/$$FILE_NAME-hugo.html || exit 1; \
+	done
 
 pdf: init
 	for f in $(IN_DIR)/*.md; do \
