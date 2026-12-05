@@ -340,7 +340,7 @@ Education
 2024 - (2027)\
 **BS Network Engineering & Information Security**; Western Governor's University
 
-Current Student, Expected Graduation Date January 2026
+Current Student, Expected Graduation Date May 2027
 
 2004 - 2008 (DNF)\
 **AAS, Networking Technology**; Ozarks Technical Community College
