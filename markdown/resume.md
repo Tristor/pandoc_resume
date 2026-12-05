@@ -25,7 +25,7 @@ business and technical boundaries, allowing me to solve almost any problem with 
 
 Experience
 ----------
-**Cisco ThousandEyes**          Feb 2022 - Present
+**Cisco ThousandEyes**          Feb 2022 - Present\
 Principal Product Management Engineer               Sep 2026 - Present
 
 Focused on special projects and programs.  Dotted line reporting from all of the PMs across various agent teams.
@@ -69,7 +69,7 @@ Product Lead, Agent Strategy & BGP                  Feb 2022 - Jun 2024
 	- Complete list of my talks and publications at the bottom of this page
 	
 
-**Mozilla**  
+**Mozilla**\
 Senior Product Manager, Network Security	Jul 2020 - Jan 2022
 
 * Working cross-functionally in the organization with Partnerships, Legal, Policy, and Engineering to ensure a smooth global rollout of DNS-Over-HTTPS (DoH) in Firefox.
@@ -87,7 +87,7 @@ Senior Product Manager, Network Security	Jul 2020 - Jan 2022
 	- Working cross-functionally with UX, Engineering, QA, and other PMs.
 
 
-**Percona**  
+**Percona**\
 Product Manager    Mar 2017 - Jul 2020
 
 * Early Product hire, and helped to establish the Product function within the company.
@@ -106,7 +106,7 @@ Product Manager    Mar 2017 - Jul 2020
 	- Other talks listed at the bottom of resume with slides linked
 
 
-**Eligible Inc.**  
+**Eligible Inc.**\
 Senior Technical Operations Engineer    Jan 2016 - Jan 2017
 
 * Managed an environment in the Cloud using Terraform and Amazon Web Services (AWS)
@@ -122,7 +122,7 @@ Senior Technical Operations Engineer    Jan 2016 - Jan 2017
 * Active part of compliance and audit readiness efforts. [Helped Eligible get SOC II and HITRUST certified!](http://www.businesswire.com/news/home/20170110006165/en)
 
 
-**SolidFire Inc.**  
+**SolidFire Inc.**\
 Senior Devops Engineer    Oct 2014 - Dec 2015
 
 * Helped grow team from 5 to 12 engineers by developing standards for
@@ -161,7 +161,7 @@ initiator).
 production environment and provide us a mechanism for dogfooding our
 product.
 
-**Rackspace Hosting** (Jul 2010 - Oct 2014)  
+**Rackspace Hosting** (Jul 2010 - Oct 2014)\
 Systems Engineer III    May 2014 - Oct 2014
 
 * Work directly with engineering and development teams to architect
@@ -261,7 +261,7 @@ Windows System Admin II      Jul 2010 - Feb 2012
 * Designated after-hours (3rd shift) subject matter expert for SSL and
   DNS.
 
-**Scholastic**  
+**Scholastic**\
 Technical Analytics Consultant    Jun 2010 - Dec 2010
 
 * Wrote complex analytic templates using VBA in Excel and PowerPoint
@@ -270,7 +270,7 @@ Technical Analytics Consultant    Jun 2010 - Dec 2010
 * Automated generation of PowerPoint presentations from analyzed data
   sets contained in Excel
 
-**Enactus**  
+**Enactus**\
 Systems Administrator     Jun 2008 - Jul 2010
 
 * Serviced and maintained HP desktops and Lenovo/IBM laptops
@@ -296,7 +296,7 @@ Systems Administrator     Jun 2008 - Jul 2010
 * Managed side-event and meeting A/V operations during company events
 * Managed Tandberg video-conference system, endpoints, and Codian MCU
 
-**Variform**  
+**Variform**\
 IT Contractor      Aug 2007 - Dec 2007
 
 * Assisted in corporate network infrastructure migration at HQ after a
@@ -307,7 +307,7 @@ IT Contractor      Aug 2007 - Dec 2007
 * Assisted in performing a lease audit and subsequent lease return
 * Provided support and migrated network infrastructure at remote sites
 
-**Janss Lumber Company LLC**  
+**Janss Lumber Company LLC**\
 Systems Administrator (freelance)    Sep 2004 - Jul 2007
 
 * Installed multi-site corporate network
@@ -316,7 +316,7 @@ Systems Administrator (freelance)    Sep 2004 - Jul 2007
 * Set up WAN and VPN systems; set up remote-access system for
   salespeople
 
-**Hilton Electronics**  
+**Hilton Electronics**\
 Systems Administrator (freelance)    Feb 2005 - Mar 2007
 
 * Built, deployed, and maintained Windows 2000 and Windows XP
@@ -324,7 +324,7 @@ Systems Administrator (freelance)    Feb 2005 - Mar 2007
 * Installed network cabling and hardware infrastructure
 * Configured and maintained network hardware
 
-**Mozilla Foundation**
+**Mozilla Foundation**\
 QA/Bug Triage (volunteer)     Nov 2003 - Aug 2006
 
 * Located, reported, and helped repair serious security vulnerability in
@@ -337,12 +337,12 @@ QA/Bug Triage (volunteer)     Nov 2003 - Aug 2006
 Education
 ---------
 
-2024 - (2026)  
+2024 - (2027)\
 **BS Network Engineering & Information Security**; Western Governor's University
 
 Current Student, Expected Graduation Date January 2026
 
-2004 - 2008 (DNF)  
+2004 - 2008 (DNF)\
 **AAS, Networking Technology**; Ozarks Technical Community College
 (Springfield, MO)
 
@@ -354,129 +354,129 @@ Students In Free Enterprise (Vice-Pres 2 Years), CPU Society (Secretary
 Certifications
 --------------
 
-**CCNA Cybersecurity**
+**CCNA Cybersecurity**\
 License dc75eaba-76b0-4c7e-9031-a2d0854c1ea0    Mar 2026
 
-**Cisco Certified Network Associate (CCNA)**
+**Cisco Certified Network Associate (CCNA)**\
 License ea190108-cac0-42bc-a0ef-cbb49fe99b26    Jan 2026
 
-**ITILv4 Foundations**  
+**ITILv4 Foundations**\
 License GR671636188TD						Mar 2024
 
-**CompTIA Project+**  
+**CompTIA Project+**\
 License 8BJTHS97PQ3LFDWF				Feb 2024
 
-**LPI Linux Essentials**  
+**LPI Linux Essentials**\
 License jc5m86nhcy							Feb 2024
 
-**CompTIA Cloud+**  
+**CompTIA Cloud+**\
 License QP8BBZ84HY60FZ3W				Feb 2024
 
-**CompTIA A+**  
+**CompTIA A+**\
 License VL0WG107FY5LFF92   			Feb 2024
 
-**CompTIA Network+**  
+**CompTIA Network+**\
 License PHD1KX52VEQ42M28   			Jun 2005
 
-**CompTIA Linux+**  
+**CompTIA Linux+**\
 License ZE59MG8D4NBQC6TJ   			May 2007
 
-**CompTIA Security+**  
+**CompTIA Security+**\
 License 3JV6ZS8D72RQSVM3   			May 2007
 
-**Certified Scrum Product Owner**  
+**Certified Scrum Product Owner**\
 Scrum Alliance, License 000348930  	Aug 2014
 
-**Microsoft Certified Professional**  
+**Microsoft Certified Professional**\
 License 6035308    					Jan 2008
 
 Talks
 ------------
-[Making Meraki SD-WAN ThousandEyes Aware PSOAPP-1618](https://www.ciscolive.com/global/learn/technical-education/session-catalog.html?search=PSOAPP-1618#/)  
+[Making Meraki SD-WAN ThousandEyes Aware PSOAPP-1618](https://www.ciscolive.com/global/learn/technical-education/session-catalog.html?search=PSOAPP-1618#/)\
 Cisco Live US		Jun 2023
 
-[The Journey to Hosting Containers on Meraki MX with ThousandEyes BRKAPP-2727](https://www.ciscolive.com/global/learn/technical-education/session-catalog.html?search=BRKAPP-2727#/)  
+[The Journey to Hosting Containers on Meraki MX with ThousandEyes BRKAPP-2727](https://www.ciscolive.com/global/learn/technical-education/session-catalog.html?search=BRKAPP-2727#/)\
 Cisco Live US		Jun 2023
 
-[Containerizing the ThousandEyes Enterprise Agent for Platform Integration BRKAPP-2727](https://www.ciscolive.com/c/dam/r/ciscolive/emea/docs/2023/pdf/BRKAPP-2727.pdf)  
+[Containerizing the ThousandEyes Enterprise Agent for Platform Integration BRKAPP-2727](https://www.ciscolive.com/c/dam/r/ciscolive/emea/docs/2023/pdf/BRKAPP-2727.pdf)\
 Cisco Live EMEA	Feb 2023
 
-[Owning end user experience in an internet world (sponsored by ThousandEyes) PRT067](https://portal.awsevents.com/events/reInvent2022/sessions/)
+[Owning end user experience in an internet world (sponsored by ThousandEyes) PRT067](https://portal.awsevents.com/events/reInvent2022/sessions/)\
 AWS re:Invent		Nov 2022
 
-[Percona XtraBackup Current and Future State](https://fosdem.org/2020/schedule/event/xtrabackup/)  
+[Percona XtraBackup Current and Future State](https://fosdem.org/2020/schedule/event/xtrabackup/)\
 FOSDEM 2020			Feb 2020
 
-[How Container Networking Affects Database Performance](https://www.youtube.com/watch?v=EXqEzZPm4I0)  
+[How Container Networking Affects Database Performance](https://www.youtube.com/watch?v=EXqEzZPm4I0)\
 KubeCon NA			Nov 2019
 
-[Introduction to Cloud Concepts & Operating Databases in the Cloud](https://tristor.ro/files/Invitation_Mr_Duzan.pdf)  
+[Introduction to Cloud Concepts & Operating Databases in the Cloud](https://tristor.ro/files/Invitation_Mr_Duzan.pdf)\
 Texas A&M - SATX	Nov 2019
 
-[Becoming Cloud Native: How Percona Brings Databases to Kubernetes Using Operators](https://tristor.ro/files/slides/Becoming%20Cloud%20Native%20-%20How%20Percona%20Brings%20Databases%20to%20Kubernetes%20Using%20Operators.pdf)  
+[Becoming Cloud Native: How Percona Brings Databases to Kubernetes Using Operators](https://tristor.ro/files/slides/Becoming%20Cloud%20Native%20-%20How%20Percona%20Brings%20Databases%20to%20Kubernetes%20Using%20Operators.pdf)\
 Percona Live EU		Sep 2019
 
-[Building a Kubernetes Operator for Percona XtraDB Cluster](https://www.percona.com/live/19/sessions/building-a-kubernetes-operator-for-percona-xtradb-cluster)  
+[Building a Kubernetes Operator for Percona XtraDB Cluster](https://www.percona.com/live/19/sessions/building-a-kubernetes-operator-for-percona-xtradb-cluster)\
 Percona Live		May 2019
 
-[Sneak Peek: Percona Kubernetes Operators on OpenShift](https://tristor.ro/files/slides/Red%20Hat%20Summit%20-%20PXC%20Operator%20Demo.pdf)  
+[Sneak Peek: Percona Kubernetes Operators on OpenShift](https://tristor.ro/files/slides/Red%20Hat%20Summit%20-%20PXC%20Operator%20Demo.pdf)\
 Red Hat Summit		May 2019
 
-[Automating Database Operations with Ansible, Chef, and Puppet](https://www.percona.com/live/e18/sessions/automating-db-ops-with-ansible-chef-and-puppet)  
+[Automating Database Operations with Ansible, Chef, and Puppet](https://www.percona.com/live/e18/sessions/automating-db-ops-with-ansible-chef-and-puppet)\
 Percona Live EU		Nov 2018
 
-[MariaDB Server 10.3 vs MySQL 8.0](https://www.percona.com/live/e18/sessions/mariadb-server-103-vs-mysql-80)  
+[MariaDB Server 10.3 vs MySQL 8.0](https://www.percona.com/live/e18/sessions/mariadb-server-103-vs-mysql-80)\
 Percona Live EU		Nov 2018
 
-[GDPR and Security Compliance for the DBA](https://www.percona.com/live/18/sessions/gdpr-and-security-compliance-for-the-dba)  
+[GDPR and Security Compliance for the DBA](https://www.percona.com/live/18/sessions/gdpr-and-security-compliance-for-the-dba)\
 Percona Live		Apr 2018
 
-[Database Technology Independent Data at Rest Encryption](https://www.percona.com/live/e17/sessions/database-technology-independent-data-at-rest-encryption)  
+[Database Technology Independent Data at Rest Encryption](https://www.percona.com/live/e17/sessions/database-technology-independent-data-at-rest-encryption)\
 Percona Live EU		Oct 2017
 
-[Why Choose Percona Server for MySQL?](https://www.percona.com/live/e17/sessions/why-choose-percona-server-for-mysql)  
+[Why Choose Percona Server for MySQL?](https://www.percona.com/live/e17/sessions/why-choose-percona-server-for-mysql)\
 Percona Live EU		Oct 2017
 
-[Basic InfoSec for Business Travelers](https://tristor.ro/ry_meraki_exchange-february_2017/)  
+[Basic InfoSec for Business Travelers](https://tristor.ro/ry_meraki_exchange-february_2017/)\
 RY Tech Talks		Feb 2017
 
-[Making Magic With Nginx: Intro to Linux System Operations, Part 2](https://tristor.ro/ry_techtalks_lisbon-september_2016/)  
+[Making Magic With Nginx: Intro to Linux System Operations, Part 2](https://tristor.ro/ry_techtalks_lisbon-september_2016/)\
 RY Tech Talks		Sep 2016
 
-[Welcome to The Cloud: Intro to Linux System Operations](https://tristor.ro/ry_techtalks_london-august_2016/)  
+[Welcome to The Cloud: Intro to Linux System Operations](https://tristor.ro/ry_techtalks_london-august_2016/)\
 RY Tech Talks		Aug 2016
 
-[Talking to The Machine](https://tristor.ro/ry_techtalks_belgrade-july_2016/)  
+[Talking to The Machine](https://tristor.ro/ry_techtalks_belgrade-july_2016/)\
 RY Tech Talks		Jul 2016
 
 Publications
 ------------
-[Data as an Anchor](https://www.youtube.com/watch?v=WfkZIjqQ-Ow)
+[Data as an Anchor](https://www.youtube.com/watch?v=WfkZIjqQ-Ow)\
 DoK Community Animation			Dec 2020
 
-[How Container Networking Affects Database Performance](https://www.percona.com/blog/2020/03/18/how-container-networking-affects-database-performance/)  
+[How Container Networking Affects Database Performance](https://www.percona.com/blog/2020/03/18/how-container-networking-affects-database-performance/)\
 Percona Engineering Blog		Mar 2020
 
-[Should Your Company Use DBaaS?](https://devops.com/should-your-company-use-dbaas/)  
+[Should Your Company Use DBaaS?](https://devops.com/should-your-company-use-dbaas/)\
 DevOps.Com						Sep 2019
 
-[Setting Up `fgallery`​ on OS X with Homebrew](https://tristor.ro/blog/2016/11/19/setting-up-fgallery-on-os-x-with-homebrew/)  
+[Setting Up `fgallery`​ on OS X with Homebrew](https://tristor.ro/blog/2016/11/19/setting-up-fgallery-on-os-x-with-homebrew/)\
 Self-Published Online   		Nov 2016
 
-[Commit Signing with Git, Hub, Keybase, and GPG](https://eligible.com/blog/commit-signing-with-git-hub-keybase-and-gpg/)  
+[Commit Signing with Git, Hub, Keybase, and GPG](https://eligible.com/blog/commit-signing-with-git-hub-keybase-and-gpg/)\
 Eligible Engineering Blog   	Nov 2016
 
-[Setting up OpenVPN on CentOS 7 using DigitalOcean](https://tristor.ro/blog/2016/05/05/setting-up-openvpn-on-centos-7-using-digitalocean/)  
+[Setting up OpenVPN on CentOS 7 using DigitalOcean](https://tristor.ro/blog/2016/05/05/setting-up-openvpn-on-centos-7-using-digitalocean/)\
 Self-Published Online   		May 2016
 
-[Securing Email: Building a Secure Email Server](http://securemail.tristor.ro/#!server.md)  
+[Securing Email: Building a Secure Email Server](http://securemail.tristor.ro/#!server.md)\
 Self-Published Online   		Aug 2014
 
 Interviews and Podcasts
 ------------
-[Tyler Duzan weighs in on data/k8s - Dos, Don'ts, Maybes, and Security!](https://www.youtube.com/watch?v=1d9aCjrlfxw)
+[Tyler Duzan weighs in on data/k8s - Dos, Don'ts, Maybes, and Security!](https://www.youtube.com/watch?v=1d9aCjrlfxw)\
 DoK Community Podcast			Nov 2020
 
 ----
 > <tristor@tristor.ro> • +1 (210)213-7249  
-> 8254 W. Eastman Pl • Lakewood, CO 80227
+> 8411 Puente • San Antonio, TX 78223
