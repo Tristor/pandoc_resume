@@ -9,9 +9,9 @@ technology with an emphasis on security. As part of exploring this passion he ha
 a broad range of technical skills including a deep understanding of Windows, Linux, and
 networking. Tyler has begun applying his methodical data-driven approach
 to decision making and strategic focus to business problems instead of technical problems
-in his role as a Product Manager.  Most recently, Tyler has joined the team at ThousandEyes,
-part of Cisco, to lead Agent Strategy growing the points of visibility around the world
-running ThousandEyes Cloud and Enterprise Agents as well as overseeing the BGP product area.
+in his role as a Product Manager.  Currently, Tyler is a Principal Product Management
+Engineer at Cisco ThousandEyes leading special projects and working across the Cisco portfolio
+to integrate ThousandEyes Assurance capabilities.
 
 My top 10 Gallup Strengths are Arranger, Responsibility, Learner, Ideation, Activator,
 Command, Achiever, Intellection, Input, Communication. My Myers-Briggs is INTJ. I specialize
@@ -25,10 +25,25 @@ business and technical boundaries, allowing me to solve almost any problem with 
 
 Experience
 ----------
-**Cisco ThousandEyes**  
-Product Lead, Agent Strategy				Jan 2022 - Present
+**Cisco ThousandEyes**          Feb 2022 - Present
+Principal Product Management Engineer               Sep 2026 - Present
 
-* Also was Product Lead for BGP from Jan 2022 to Nov 2023
+Focused on special projects and programs.  Dotted line reporting from all of the PMs across various agent teams.
+
+* Product Lead for ThousandEyes built-in across Wireless, Switching, and Routing
+* Product Lead for Common Container Architecture
+* Product Lead for ThousandEyes Assurance Library
+
+
+Group Product Manager for Points of Visibility      Jun 2024 - Sep 2026
+
+* Manager of Product Managers
+* Working across all agent types at ThousandEyes to align core test types and functionality
+* Owned the embed strategy for all agent types at ThousandEyes within the Cisco portfolio
+* Strategic planning in conjunction with Directors of Engineering and Product peers across Cisco
+
+Product Lead, Agent Strategy & BGP                  Feb 2022 - Jun 2024
+
 * Drive integrations of the ThousandEyes Enterprise Agent across new platforms within and without the Cisco portfolio.
 	- Product Lead for the Meraki / ThousandEyes Integration project announced at Cisco Live 2023 (GA 11/14/23)
 	- Drove Cisco Nexus team to incorporate the Cisco Application Hosting Framework (CAF) into NX-OS (released 05/31/2023 w/ 10.3.3), enabling
@@ -338,6 +353,12 @@ Students In Free Enterprise (Vice-Pres 2 Years), CPU Society (Secretary
 
 Certifications
 --------------
+
+**CCNA Cybersecurity**
+License dc75eaba-76b0-4c7e-9031-a2d0854c1ea0    Mar 2026
+
+**Cisco Certified Network Associate (CCNA)**
+License ea190108-cac0-42bc-a0ef-cbb49fe99b26    Jan 2026
 
 **ITILv4 Foundations**  
 License GR671636188TD						Mar 2024

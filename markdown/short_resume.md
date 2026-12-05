@@ -19,22 +19,33 @@ problem with aplomb.
 
 Experience
 ----------
-**Cisco ThousandEyes**  
-Product Lead, Agent Strategy				Jan 2022 - Present
+**Cisco ThousandEyes**  		Feb 2022 - Present
+Principal Product Management Engineer 		Sep 2026 - Present
 
-* Also was Product Lead for BGP from Jan 2022 to Nov 2023
-* Drive integrations of the ThousandEyes Enterprise Agent across new platforms within and without the Cisco portfolio.
-	- Product Lead for the Meraki / ThousandEyes Integration project announced at Cisco Live 2023 (GA 11/14/23)
-	- Drove Cisco Nexus team to incorporate the Cisco Application Hosting Framework (CAF) into NX-OS (released 05/31/2023 w/ 10.3.3), enabling
-	deployment of ThousandEyes Enterprise Agents on Nexus 9k and Nexus 3k devices running NX-OS.
-	- Drove ongoing work with Cisco SDWAN Routing and Cisco Catalyst Switching to add Enterprise Agent support to additional device PIDs.
-* Roadmapping and Release Planning for Enterprise Agent, defining new feature targets and OKRs in conjunction with the DirEng & EMs
-* Roadmapping and Location Planning for Cloud Agent PoPs, defining new locations based on customer request and company strategy in conjuction with the EM.
-* Working cross-functionally with Revenue Product, Finance, Sales, Strategy & Operations, and Legal teams on new pricing strategies and models for the ThousandEyes CEA business
-* Continued driving partnership work between ThousandEyes and AWS, turning this into a Product-led rather than BizDev-led motion
-	- First announced integration with AWS path visualization enhancements announced at Cisco Live US 2023
-* Assisting the Sales team to help close strategic deals by ensuring customers understand and are engaged in our long-term strategic vision and product roadmap
+Focused on special projects and programs.  Dotted line reporting from all of the PMs across various agent teams.
+
+* Product Lead for ThousandEyes Built-In across Wireless, Switching, and Routing
+* Product Lead for Common Container Architecture
+* Product Lead for ThousandEyes Assurance Library
+
+
+Group Product Manager for Points of Visibility		Jun 2024 - Sep 2026
+
+* Manager of Product Managers
+* Working across all agent types at ThousandEyes to align core test types and functionality
+* Owned the embed strategy within the Cisco portfolio
+* Strategic planning in conjunction with Directors of Engineering and Product peers across Cisco
+
+Product Lead, Agent Strategy & BGP				Feb 2022 - Jun 2024
+
+* Drive integrations of the ThousandEyes Enterprise Agent across new platforms within and without the Cisco portfolio
+* Roadmapping, release planning, defining new feature targets and OKRs in conjunction with engineering management
+* Location planning for new Cloud Agent PoPs
+* Working cross-functionally with Revenue Product, Finance, Sales, Strategy, Operations, and Legal teams
+* Drove partnership between ThousandEyes and AWS
+* Assisted the Sales team in closing strategic deals, including the largest deal in ThousandEyes history and 3 of our 5 top revenue customers
 * Talked at conferences around the world about ThousandEyes
+
 
 **Mozilla**  
 Senior Product Manager, Network Security	Jul 2020 - Jan 2022
